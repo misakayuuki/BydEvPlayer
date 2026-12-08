@@ -4,16 +4,12 @@
     android:versionCode="21"
     android:versionName="2.1.0">
 
-    <!--
-      targetSdk 保持 30，和诊断器一致（那套配置已在车机上验证通过）：
-      AudioAttributes.Builder.addTag 是 maxTargetSdk=R 的隐藏 API，target>30 会被挡；
-      READ_EXTERNAL_STORAGE 在 target 30 下仍然有效（target 33+ 就失效了）。
-    -->
+    <!-- targetSdk 固定为 30：车外音频接口与存储权限在这一档位下可用。 -->
     <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="30" />
 
     <!-- 读取本机音频文件 -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-    <!-- 音量 +/- 按钮 -->
+    <!-- 调整系统媒体音量 -->
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
 
     <application
