@@ -1,0 +1,11 @@
+# 构建产物
+build/
+dist/
+
+# 签名文件：每个人的本地签名，绝不提交
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.pyc
